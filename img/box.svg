@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="170" viewBox="0 0 240 170" role="img" aria-label="Open mystery box with a mint question mark badge">
+<g fill="none" stroke="#28221e" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+<g id="box-sparks">
+<path d="M120 6V17M100 9L105 17M140 9L135 17" stroke="#f6b628" stroke-width="4"/>
+<path d="M46 12Q47 21 55 22Q47 23 46 32Q45 23 37 22Q45 21 46 12Z" fill="#ffca48" stroke-width="2.2"/>
+<path d="M194 15Q195 21 201 22Q195 23 194 29Q193 23 187 22Q193 21 194 15Z" fill="#70d8c7" stroke-width="2.2"/>
+</g>
+<g id="box-inside">
+<path d="M72 43L64 28Q62.4 25 66 25H174Q177.6 25 176 28L168 43Z" fill="#fff0d6"/>
+<path d="M73.5 39H166.5" stroke="#f5c88e" stroke-width="3"/>
+<path d="M48 66L72 43H168L192 66Z" fill="#a86540"/>
+<path d="M48 66L72 43V66ZM192 66L168 43V66Z" fill="#7c472e" stroke-width="2.4"/>
+</g>
+<g id="box-body">
+<path d="M48 66H192V151Q192 156 187 156H53Q48 156 48 151Z" fill="#f4ba81"/>
+<path stroke="none" fill="#ffdfba" d="M49 70H184V137Q184 148 173 148H49Z"/>
+<path stroke="none" fill="#efb77e" d="M49 68H191L182 87Q181 90 177 90H63Q59 90 58 87Z"/>
+<path d="M54 96V126M54 132V136" stroke="#fff7e6" stroke-width="3.5"/>
+<path d="M66 156V128L71 131L76 128L81 131L86 128V156" fill="#65cdbd" stroke-width="2.2"/>
+<path d="M71 136V149" stroke="#b7f3dd" stroke-width="2.5"/>
+<path d="M66 116H79M66 121H74" stroke="#c68853" stroke-width="2"/>
+<path d="M154 142H176M159 136V124M155 128L159 124L163 128M171 136V124M167 128L171 124L175 128" stroke-width="2.4"/>
+<path d="M48 66V151Q48 156 53 156H187Q192 156 192 151V66"/>
+</g>
+<g id="box-flaps">
+<path d="M72 43H36Q34 43 32 45L13 63Q10 66 15 66H48Z" fill="#fff6e4"/>
+<path d="M168 43H204Q206 43 208 45L227 63Q230 66 225 66H192Z" fill="#fff6e4"/>
+<path d="M24 61H45M195 61H216" stroke="#f6ce97" stroke-width="3"/>
+<path d="M48 66H192L180 84Q178.67 86 176 86H64Q61.33 86 60 84Z" fill="#ffedd2"/>
+<path d="M57 71H183" stroke="#fffef5" stroke-width="3"/>
+<path d="M67 81H173" stroke="#f6ce97" stroke-width="3"/>
+</g>
+<g id="box-badge" transform="translate(120 121)">
+<circle cx="1.5" cy="3" r="27" fill="#ae632e" opacity=".35" stroke="none"/>
+<circle r="27" fill="#fffaf0" stroke-width="2.8"/>
+<circle r="22" fill="#a6ebdc" stroke-width="1.8"/>
+<path d="M-18 0A18 18 0 0 1-10-15" stroke="#e2fff3" stroke-width="2.4"/>
+<g transform="rotate(-7)">
+<path d="M-8-7C-8-17 8.5-17 8.5-7.5C8.5-.8 0-1.5 0 4.8" stroke-width="5"/>
+<circle cy="13" r="3" fill="#28221e" stroke="none"/>
+</g></g></g></svg>
