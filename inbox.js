@@ -3,7 +3,7 @@
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 /* Only accounts that are verified. Fill a blank and its card (and button) appears by itself. */
-const CONTACT = { email: '', github: 'https://github.com/sameer745288', linkedin: '', telegram: 'devSAM_001', instagram: '', resume: '' };
+const CONTACT = { email: 'samking9955@gmail.com', github: 'https://github.com/sameer745288', linkedin: '', telegram: 'devSAM_001', instagram: '', resume: '' };
 
 const ic = d => `<svg class="ric" viewBox="0 0 64 64" aria-hidden="true">${d}</svg>`;
 const routes = [
@@ -94,12 +94,15 @@ form.addEventListener('submit', e => {
   fields.forEach(el => mark(el, problem(el)));
   const bad = fields.find(el => problem(el));
   if (bad) { say('', ''); bad.focus(); return; }
-  const mode = $('[name=sim]:checked').value;
-  if (mode === 'offline' || !navigator.onLine) return say('off', offlineText);
-  say('', ''); form.classList.add('sending'); send.textContent = 'Sending…'; send.setAttribute('aria-busy', 'true'); fields.forEach(el => el.readOnly = true);
+  /* hand the postcard to the visitor's email app, addressed to Sam */
+  const [name, email, sub, msg] = fields.map(el => el.value.trim());
+  const body = `${msg}\n\n${name}\n${email}`.replace(/\r?\n/g, '\r\n');
+  const href = `mailto:${CONTACT.email}?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}`;
+  $('#mail-direct').href = href;
+  say('', ''); form.classList.add('sending'); send.textContent = 'Opening your email…'; send.setAttribute('aria-busy', 'true'); fields.forEach(el => el.readOnly = true);
+  location.href = href;
   setTimeout(() => {
     fields.forEach(el => el.readOnly = false); send.removeAttribute('aria-busy');
-    if (mode === 'fail') { form.classList.remove('sending'); send.textContent = 'Try again'; return say('fail', 'That didn’t go through (simulated). Everything you typed is still here.'); }
     form.classList.add('fold');
     setTimeout(() => {
       form.classList.remove('sending', 'fold'); form.hidden = true; landed.hidden = false; send.textContent = 'Send message';
@@ -107,7 +110,7 @@ form.addEventListener('submit', e => {
       $$('[data-r]').forEach(x => x.setAttribute('aria-pressed', false)); react(art(), 'I’m listening.');
       landed.focus({ preventScroll: true }); landed.scrollIntoView({ block: 'center', behavior: still.matches ? 'auto' : 'smooth' });
     }, still.matches ? 0 : 900);
-  }, 1100);
+  }, 600);
 });
 $('#again').onclick = () => { landed.hidden = true; form.hidden = false; fields[0].focus(); };
 
