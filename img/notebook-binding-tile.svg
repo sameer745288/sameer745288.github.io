@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="104" height="66" viewBox="0 33 104 66" preserveAspectRatio="none">
+<title>Nine charcoal notebook rings with a warm paper crease</title>
+<defs>
+<linearGradient id="samFold" stop-color="#825d38">
+<stop stop-color="#825d38" stop-opacity="0"/><stop stop-color="#825d38" offset=".26" stop-opacity=".015"/><stop stop-color="#825d38" offset=".4" stop-opacity=".065"/><stop stop-color="#825d38" offset=".47" stop-opacity=".15"/><stop stop-color="#825d38" offset=".5" stop-opacity=".27"/><stop stop-color="#825d38" offset=".54" stop-opacity=".12"/><stop stop-color="#825d38" offset=".66" stop-opacity=".035"/><stop stop-color="#825d38" offset="1" stop-opacity="0"/>
+</linearGradient>
+<g id="samPunch">
+<circle cy="1" r="6.4" fill="#fffef5"/>
+<circle r="6.2" fill="#c8b493"/>
+<circle r="5.35" fill="#241e1b"/>
+<path d="M-4 1Q0 6.5 4 1Q0 4-4 1" fill="#766248"/>
+</g>
+<g id="samRing" fill="none" stroke-linecap="round">
+<path d="M31 1Q52 4 73 1" stroke="#684723" stroke-opacity=".12" stroke-width="7"/>
+<path d="M31 1Q52 2 73 1" stroke="#684723" stroke-opacity=".19" stroke-width="3"/>
+<use xlink:href="#samPunch" x="31"/><use xlink:href="#samPunch" x="73"/>
+<path d="M31 0C32-11 72-11 73 0" stroke="#27221e" stroke-width="7"/>
+<path d="M31 0C32-11 72-11 73 0" stroke="#625951" stroke-width="2.8"/>
+<path d="M33-4C37-8 46-9 55-9M59-8.7L63-8" stroke="#ffefd2" stroke-width="1.65"/>
+</g></defs>
+<rect y="33" width="104" height="66" fill="url(#samFold)"/><path d="M52 33V99" stroke="#6e4a2c" stroke-opacity=".34" stroke-width="1.4"/><path d="M54 33V99" stroke="#fffef4" stroke-opacity=".67"/><use xlink:href="#samRing" y="66"/></svg>
